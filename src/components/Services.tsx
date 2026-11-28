@@ -20,9 +20,9 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
-              className="bg-base p-8 hover:bg-panel transition-colors"
+              className="service-card bg-panel p-8 transition-colors"
             >
-              <span className="annotation text-[11px] text-amber">{s.code}</span>
+              <span className="service-icon" aria-hidden="true">{['⌘', '◇', '⤧', '✳'][i]}</span>
               <h3 className="font-display text-xl font-medium text-text mt-3 mb-2">
                 {s.title}
               </h3>
@@ -30,6 +30,7 @@ export default function Services() {
             </motion.div>
           ))}
         </div>
+        <a className="text-link section-more-link" href="/services/">A closer look at our services <span aria-hidden="true">+</span></a>
       </div>
     </section>
   )

@@ -1,3 +1,6 @@
+import founderPortrait from '../assets/founder-ibrahim.jpg'
+import coFounderPortrait from '../assets/K2.JPG'
+
 export const services = [
   {
     code: 'WEB',
@@ -51,13 +54,13 @@ export const team = [
     name: 'Abubakar Ibrahim Ibrahim',
     role: 'Founder',
     bio: 'The technical mind behind every build — from architecture to deployment.',
-    image: 'K1.jpg',
+    image: founderPortrait,
   },
   {
     name: 'Ahmad Aliyu Rano',
     role: 'Co-Founder',
     bio: 'Manages the business side of Smookyhub — operations, strategy, and client relations.',
-    image: 'K2.JPG',
+    image: coFounderPortrait,
   },
 ]
 

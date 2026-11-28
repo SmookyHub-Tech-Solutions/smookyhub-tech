@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Smookyhub Tech Solutions</title>
+  <rect width="64" height="64" rx="17" fill="#2c4833"/>
+  <g fill="none" stroke="#fafbf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m22 21-11 11 11 11m20-22 11 11-11 11M37 15 27 49"/>
+  </g>
+</svg>

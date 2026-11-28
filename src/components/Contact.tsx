@@ -14,7 +14,7 @@ export default function Contact() {
     e.preventDefault()
 
     const text = [
-      `New enquiry from smookyhub.com`,
+      `New enquiry from www.smooky.site`,
       `Name: ${name}`,
       `Email: ${email}`,
       ``,
@@ -38,7 +38,7 @@ export default function Contact() {
           one tap and it's on its way to us.
         </p>
 
-        <form onSubmit={handleSubmit} className="grid gap-6">
+        <form onSubmit={handleSubmit} className="contact-form grid gap-6">
           <div className="grid md:grid-cols-2 gap-6">
             <label className="block">
               <span className="annotation text-[11px] text-faint block mb-2">Name</span>
@@ -80,7 +80,7 @@ export default function Contact() {
 
           <button
             type="submit"
-            className="justify-self-start bg-amber text-ink font-medium px-7 py-3 hover:bg-amber-dim transition-colors"
+            className="button justify-self-start"
           >
             Send to WhatsApp
           </button>

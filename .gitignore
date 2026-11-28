@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Private enquiry data and migration backups
+.data/
+.archive/
+.vercel/
+*.sqlite
+*.sqlite-*
